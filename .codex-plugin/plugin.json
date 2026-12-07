@@ -7,7 +7,7 @@
   },
   "repository": "https://github.com/SteveImmanuel/no-slop-101",
   "license": "MIT",
-  "skills": "./.agents/skills/",
+  "skills": "./skills/",
   "interface": {
     "displayName": "No-Slop 101",
     "shortDescription": "Coding and communication rules for agents",

@@ -2,8 +2,8 @@
 
 Shared agent skills for coding and communication:
 
-- [general](.agents/skills/general/SKILL.md): language style, how to talk, and other interaction rules.
-- [coding](.agents/skills/coding/SKILL.md): simple implementations, code reuse, style, and conventions.
+- [general](skills/general/SKILL.md): language style, how to talk, and other interaction rules.
+- [coding](skills/coding/SKILL.md): simple implementations, code reuse, style, and conventions.
 
 ## Installation
 
@@ -55,7 +55,7 @@ qwen extensions update no-slop-101
 
 ## Package maintenance
 
-All four harnesses load the files under [`.agents/skills/`](.agents/skills/). Packaging is defined in:
+All four harnesses load the files under [`skills/`](skills/). Packaging is defined in:
 - Claude Code: [plugin manifest](.claude-plugin/plugin.json) and [marketplace](.claude-plugin/marketplace.json).
 - Codex: [plugin manifest](.codex-plugin/plugin.json) and [marketplace](.agents/plugins/marketplace.json).
 - Pi: [`package.json`](package.json).

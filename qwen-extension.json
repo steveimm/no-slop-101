@@ -3,5 +3,5 @@
   "version": "0.3.5",
   "displayName": "No-Slop 101",
   "description": "Shared coding and communication skills for concise, factual agent behavior.",
-  "skills": ".agents/skills"
+  "skills": "skills"
 }

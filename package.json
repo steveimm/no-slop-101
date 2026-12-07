@@ -17,7 +17,7 @@
   "homepage": "https://github.com/SteveImmanuel/no-slop-101#readme",
   "pi": {
     "skills": [
-      "./.agents/skills"
+      "./skills"
     ]
   }
 }
