@@ -17,7 +17,7 @@ case "$1" in
 esac
 
 repo_root="$(cd -- "${BASH_SOURCE[0]%/*}/.." && pwd)"
-files=(package.json .claude-plugin/plugin.json .codex-plugin/plugin.json)
+files=(package.json .claude-plugin/plugin.json .codex-plugin/plugin.json qwen-extension.json)
 contents=()
 fields=()
 current_version=''
